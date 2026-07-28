@@ -1,0 +1,22 @@
+# Environment
+.venv/
+
+# Data — large and fully reproducible from raw_data/ via the pipeline
+staging/
+parquet/
+*.duckdb
+*.duckdb.wal
+
+# Raw data is 1.4 GB — keep it local, document the source in the README instead
+raw_data/
+
+# Notebook noise
+.ipynb_checkpoints/
+
+# Claude Code — local settings only; .claude/settings.json is shareable
+.claude/settings.local.json
+# Uncomment to keep project context out of the public repo:
+CLAUDE.md
+
+# macOS
+.DS_Store
